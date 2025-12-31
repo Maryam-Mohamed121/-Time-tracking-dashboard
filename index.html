@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="style.css" />
+
+    <title>Frontend Mentor | Time tracking dashboard</title>
+  </head>
+  <body>
+    <main class="main-container">
+      <section class="time-changes-container">
+        <div class="user-info-container">
+          <img src="images/image-jeremy.png" alt="Jeremy" />
+          <div>
+            <p>Report for</p>
+            <p class="user-name">Jeremy Robson</p>
+          </div>
+        </div>
+        <div class="time-buttons">
+          <button class="change-time-btn">Daily</button>
+          <button class="change-time-btn active">Weekly</button>
+          <button class="change-time-btn">Monthly</button>
+        </div>
+      </section>
+      <section class="card-container">
+        <section class="outer-card orange" data-title="Work">
+          <div class="inner-card">
+            <div class="header">
+              <p class="title">Work</p>
+              <img
+                src="images/icon-ellipsis.svg"
+                alt="icon-ellipsis"
+                class="ellipsis"
+              />
+            </div>
+            <div class="hours-container">
+              <p class="hours"></p>
+              <p class="previous"></p>
+            </div>
+          </div>
+          <img src="images/icon-work.svg" alt="Work" class="bg-img" />
+        </section>
+        <section class="outer-card blue" data-title="Play">
+          <div class="inner-card">
+            <div class="header">
+              <p class="title">Play</p>
+              <img
+                src="images/icon-ellipsis.svg"
+                alt="icon-ellipsis"
+                class="ellipsis"
+              />
+            </div>
+            <div class="hours-container">
+              <p class="hours"></p>
+              <p class="previous"></p>
+            </div>
+          </div>
+          <img src="images/icon-play.svg" alt="play" class="bg-img" />
+        </section>
+        <section class="outer-card pink" data-title="Study">
+          <div class="inner-card">
+            <div class="header">
+              <p class="title">Study</p>
+              <img
+                src="images/icon-ellipsis.svg"
+                alt="icon-ellipsis"
+                class="ellipsis"
+              />
+            </div>
+            <div class="hours-container">
+              <p class="hours"></p>
+              <p class="previous"></p>
+            </div>
+          </div>
+          <img src="images/icon-study.svg" alt="study" class="bg-img" />
+        </section>
+        <section class="outer-card green" data-title="Exercise">
+          <div class="inner-card">
+            <div class="header">
+              <p class="title">Exercise</p>
+              <img
+                src="images/icon-ellipsis.svg"
+                alt="icon-ellipsis"
+                class="ellipsis"
+              />
+            </div>
+            <div class="hours-container">
+              <p class="hours"></p>
+              <p class="previous"></p>
+            </div>
+          </div>
+          <img
+            src="images/icon-exercise.svg"
+            alt="icon-exercise"
+            class="bg-img"
+          />
+        </section>
+        <section class="outer-card purple" data-title="Social">
+          <div class="inner-card">
+            <div class="header">
+              <p class="title">Social</p>
+              <img
+                src="images/icon-ellipsis.svg"
+                alt="icon-ellipsis"
+                class="ellipsis"
+              />
+            </div>
+            <div class="hours-container">
+              <p class="hours"></p>
+              <p class="previous"></p>
+            </div>
+          </div>
+          <img src="images/icon-social.svg" alt="icon-social" class="bg-img" />
+        </section>
+        <section class="outer-card yellow" data-title="Self Care">
+          <div class="inner-card">
+            <div class="header">
+              <p class="title">Self Care</p>
+              <img
+                src="images/icon-ellipsis.svg"
+                alt="icon-ellipsis"
+                class="ellipsis"
+              />
+            </div>
+            <div class="hours-container">
+              <p class="hours"></p>
+              <p class="previous"></p>
+            </div>
+          </div>
+          <img
+            src="images/icon-self-care.svg"
+            alt="icon-self-care"
+            class="bg-img"
+          />
+        </section>
+      </section>
+    </main>
+
+    <footer class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+        >Frontend Mentor</a
+      >. Coded by
+      <a href="https://www.frontendmentor.io/profile/Maryam-Mohamed121"
+        >Maryam Mohamed</a
+      >.
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
