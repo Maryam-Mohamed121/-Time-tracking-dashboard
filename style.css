@@ -266,6 +266,9 @@ body {
     gap: 0.5rem;
     padding-bottom: 1rem;
   }
+  .hours {
+    font-size: 3rem;
+  }
 }
 
 @media (min-width: 1920px) {
